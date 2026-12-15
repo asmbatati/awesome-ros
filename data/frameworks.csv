@@ -1059,3 +1059,4 @@ robot_calibration,https://github.com/mikeferguson/robot_calibration,,"Sensing & 
 zenoh-plugin-dds,https://github.com/eclipse-zenoh/zenoh-plugin-dds,,,Middleware & Communication
 zenoh-plugin-ros2dds,https://github.com/eclipse-zenoh/zenoh-plugin-ros2dds,,,Middleware & Communication
 zmqpp_vendor,https://github.com/autowarefoundation/zmqpp_vendor,,,
+autotunempc-examples,https://github.com/kaiden8/autotunempc-examples,"Ground Robots (UGVs legged wheeled); Autonomous Vehicles (cars, trucks, delivery robots); Robots for Education & Research","Classical Control (PID, MPC, etc.)",
